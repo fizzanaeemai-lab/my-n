@@ -1,0 +1,25 @@
+body{
+    background-color: salmon;
+}
+
+img{
+    border-radius: 150px;
+    height: 500px;
+    margin-left: 42%;
+}
+
+h1{
+    color: khaki;
+    margin-top: 20px;
+    text-align: center;
+    background-color: salmon;
+
+}
+
+P{
+    text-align: center;
+    color: khaki;
+    background-color: salmon
+
+    
+}
